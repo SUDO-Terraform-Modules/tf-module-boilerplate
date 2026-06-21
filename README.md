@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> This repository is now a public archive and is no longer maintained as a template. We have decided to maintain a single Terraform module template in the `sudo-terraform-aws-modules` organization:
+>
+> https://github.com/sudo-terraform-aws-modules/sudo-terraform-module-template
+>
+> A fork of this template is available in this organization:
+>
+> https://github.com/sudo-terraform-modules/sudo-terraform-module-template
+>
+> The fork will be periodically synchronized with the upstream repository whenever changes are made in the `sudo-terraform-aws-modules` organization.
+
 # Terraform Module Boilerplate
 
 A standardized template for creating Terraform modules with consistent structure and best practices.
